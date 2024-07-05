@@ -1,0 +1,19 @@
+server:
+  port: 80
+spring:
+  mvc:
+    pathmatch:
+      matching-strategy: ANT_PATH_MATCHER
+knife4j:
+  enable: true
+logging:
+  config: classpath:log4j-spring.xml
+alipay:
+  pid: 请填写商户ID
+  appid: 请填写appid
+  privatekey: 请填写应用私钥
+  alipaypublickey: 请填写支付宝公钥
+  use_open_id: false/true
+  openid: 请填写openid
+  userid: 请填写userid
+  app_auth_token: 请填写appAuthToken
